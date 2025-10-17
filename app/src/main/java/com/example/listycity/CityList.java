@@ -15,8 +15,8 @@ public class CityList {
 
     /**
      * This adds a city to the list if the city does not exist
-     * @param city This is a candidate city to add
-     * @throws IllegalArgumentException if the city already exists in the list
+     *  city This is a candidate city to add
+     *  IllegalArgumentException if the city already exists in the list
      */
     public void add(City city) {
         if (cities.contains(city)) {
@@ -27,8 +27,8 @@ public class CityList {
 
     /**
      * Checks if a city is in the list
-     * @param city The city to check for
-     * @return true if the city is in the list, false otherwise
+     * city The city to check for
+     * return true if the city is in the list, false otherwise
      */
     public boolean hasCity(City city) {
         return cities.contains(city);
@@ -36,8 +36,8 @@ public class CityList {
 
     /**
      * Deletes a city from the list
-     * @param city The city to delete
-     * @throws IllegalArgumentException if the city is not in the list
+     * city The city to delete
+     * IllegalArgumentException if the city is not in the list
      */
     public void delete(City city) {
         if (!cities.contains(city)) {
@@ -48,7 +48,7 @@ public class CityList {
 
     /**
      * Returns the number of cities in the list
-     * @return The count of cities
+     * return The count of cities
      */
     public int countCities() {
         return cities.size();
@@ -56,7 +56,7 @@ public class CityList {
 
     /**
      * This returns a sorted list of cities
-     * @return Return the sorted list
+     * return Return the sorted list
      */
     public List<City> getCities() {
         List<City> list = new ArrayList<>(cities);
