@@ -17,8 +17,8 @@ public class City implements Comparable<City> {
 
     /**
      * Constructor for City
-     * @param city The name of the city
-     * @param province The province where the city is located
+     *  city The name of the city
+     *  province The province where the city is located
      */
     City(String city, String province) {
         this.city = city;
@@ -27,7 +27,7 @@ public class City implements Comparable<City> {
 
     /**
      * Gets the city name
-     * @return The name of the city
+     * return The name of the city
      */
     String getCityName() {
         return this.city;
@@ -35,7 +35,7 @@ public class City implements Comparable<City> {
 
     /**
      * Gets the province name
-     * @return The name of the province
+     * return The name of the province
      */
     String getProvinceName() {
         return this.province;
@@ -43,8 +43,8 @@ public class City implements Comparable<City> {
 
     /**
      * Compares this city with another city based on city names
-     * @param o The object to compare with
-     * @return A negative integer, zero, or a positive integer as this city name
+     *The object to compare with
+     * return A negative integer, zero, or a positive integer as this city name
      *         is less than, equal to, or greater than the specified city name
      */
     @Override
@@ -54,8 +54,8 @@ public class City implements Comparable<City> {
 
     /**
      * Checks if two cities are equal based on city and province names
-     * @param o The object to compare with
-     * @return true if both cities have the same name and province, false otherwise
+     * The object to compare with
+     * return true if both cities have the same name and province, false otherwise
      */
     @Override
     public boolean equals(Object o) {
@@ -67,7 +67,7 @@ public class City implements Comparable<City> {
 
     /**
      * Generates hash code for the city
-     * @return The hash code based on city and province names
+     * return The hash code based on city and province names
      */
     @Override
     public int hashCode() {
